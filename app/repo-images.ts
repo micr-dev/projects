@@ -65,6 +65,7 @@ const repoImages: Record<string, string> = {
   "kefine-website": "kefine-website.webp",
   "keyflare-qmk-tool": "keyflare-qmk-tool.webp",
   "keygen-bench": "keygen-bench.webp",
+  "xianyu-cli": "xianyu-cli.webp",
   "vinted-cli": "vinted-cli.webp",
   "reddit-cli": "reddit-cli.webp",
   cloudssh: "cloudssh.webp",

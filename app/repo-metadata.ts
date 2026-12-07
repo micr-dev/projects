@@ -320,6 +320,12 @@ export const repoMetadata: Record<string, RepoMetadata> = {
     livePreviewUrl: "https://keygen.micr.dev",
     isPrivate: false,
   },
+  "xianyu-cli": {
+    repo: "Microck/xianyu-cli",
+    sourceUrl: "https://github.com/Microck/xianyu-cli",
+    livePreviewUrl: "https://xianyu.micr.dev/docs",
+    isPrivate: false,
+  },
   "vinted-cli": {
     repo: "Microck/vinted-cli",
     sourceUrl: "https://github.com/Microck/vinted-cli",

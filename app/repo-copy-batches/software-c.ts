@@ -1,6 +1,38 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const softwareBatchC = {
+  "enquadre": {
+    paragraphs: [
+      "enquadre is an offline-first screenshot tool for Windows, macOS, and Linux.",
+      "Capture regions or windows, annotate images, redact details, and copy text with OCR.",
+      "A native tray and separate Rust-based editor keep the capture workflow small and responsive.",
+    ],
+    languages: ["Rust", "C", "TypeScript", "JavaScript", "CSS", "HTML", "Swift", "Python", "Shell", "PowerShell", "NSIS", "MDX"],
+  },
+  "openvector": {
+    paragraphs: [
+      "openvector converts raster images into editable vectors on your device.",
+      "Use its browser editor, desktop app, CLI, or Node.js library to trace images and export vector formats.",
+      "A shared Rust engine powers automatic tracing, palette controls, segmentation editing, and background removal.",
+    ],
+    languages: ["Rust", "C", "TypeScript", "JavaScript", "CSS", "HTML", "Python", "Shell", "PowerShell", "NSIS"],
+  },
+  "cllm": {
+    paragraphs: [
+      "cllm runs open-weight models on Colab or Kaggle GPUs through a local API endpoint.",
+      "It provides OpenAI- and Anthropic-compatible interfaces for coding tools, with a panel for models and runtime settings.",
+      "This fork of kllm adds a Colab runtime and GPU selection; the upstream project supplies the relay, Kaggle integration, and panel.",
+    ],
+    languages: ["Python", "JavaScript", "HTML", "CSS", "Jinja", "Shell", "PowerShell", "Batchfile"],
+  },
+  "ableton-cli": {
+    paragraphs: [
+      "ableton-cli controls an open Ableton Live Set from a terminal.",
+      "It can inspect sessions, create tracks and clips, edit notes, and control playback through a Live Remote Script.",
+      "The Python CLI is a fork of Ableton MCP and communicates directly with the script without requiring an MCP server.",
+    ],
+    languages: ["Python"],
+  },
   "elevenlabs-cli": {
     paragraphs: [
       "ElevenLabs CLI brings the ElevenLabs web app's audio tools to the terminal using an imported browser session.",
@@ -147,9 +179,9 @@ export const softwareBatchC = {
   },
   tuireel: {
     paragraphs: [
-      "Tuireel executes scripted terminal sessions, captures frames, and renders polished MP4, WebM, or GIF demos with optional cursors and sound effects based on declarative configs.",
-      "Shooting a terminal demo by hand means juggling screen recorders, overlays, and inconsistent timing instead of describing the flow up front.",
-      "The CLI scaffolds JSONC configs, replays step sequences, and composes overlays via delivery profiles and presets so the final video is reproducible.",
+      "Tuireel is a proof of concept for recording scripted terminal sessions as video.",
+      "It describes terminal interactions in configuration, captures frames, and aims to render MP4, WebM, or GIF demos with optional overlays.",
+      "The repository currently marks the proof of concept as not working.",
     ],
     languages: ["TypeScript", "JavaScript"],
   },
@@ -179,9 +211,9 @@ export const softwareBatchC = {
   },
   vapora: {
     paragraphs: [
-      "Vapora is an interactive OSINT tool that maps a Steam account's friend graph, enriches nodes with metrics, and exports Gephi-ready CSVs plus a probable-friends report.",
-      "Researching communities by hand means repeatedly crawling lists and manually computing centrality, which makes the workflow slow and error-prone.",
-      "The wizard collects a Steam API key and target, executes a depth-limited BFS, and annotates each node with degree, betweenness, and community labels before writing the exports.",
+      "Vapora explores public Steam friend networks through a desktop app, local browser interface, or CLI.",
+      "Scan an account, inspect communities and hubs, compare friend rankings, and browse dated account history.",
+      "All three interfaces share the scanner and saved runs, with exports including JSON, Gephi CSV, and Obsidian vaults.",
     ],
     languages: ["Python"],
   },
@@ -267,9 +299,9 @@ export const softwareBatchC = {
   },
   "telnyx-voice-agent": {
     paragraphs: [
-      "Telnyx-voice-agent is an outbound voice agent that places phone calls, lets a managed AI assistant handle the conversation, and keeps a live operator in the approval loop.",
-      "Fully autonomous calling can make consequential decisions without human oversight, while manual calling loses the speed and consistency of an assistant, so this project keeps the operator one notification away from each sensitive step.",
-      "The Python service uses Telnyx Call Control and AI Assistant webhooks, ntfy push actions for approve, deny, and reply decisions, Ed25519 verification, bearer-protected endpoints, and SQLite persistence for calls, transcripts, and dual-channel recordings.",
+      "Telnyx Voice Agent is a partially working outbound calling experiment with live operator approvals.",
+      "It places calls through Telnyx and forwards sensitive decisions to an operator through push notifications.",
+      "The Python service handles webhooks, call records, transcripts, and recordings; the repository describes the project as semi-working.",
     ],
     languages: ["Python", "Dockerfile"],
   },

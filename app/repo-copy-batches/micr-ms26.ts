@@ -3,9 +3,9 @@ import type { RepoDescription } from "../repo-description-types";
 export const micrMs26Batch = {
   "m-d/about": {
     paragraphs: [
-      "About holds the bio, timeline, and supporting copy that the micr.dev Spline scene renders for the about surface of the 3D portfolio.",
-      "Keeping the about narrative separate lets the portfolio treat biography, timeline, and scene-specific copy as their own layer instead of stuffing them into the landing repo.",
-      "The repo keeps the same Spline embed, text fragments, and static assets in sync with the rest of micr.dev so the about slide loads instantly with the correct styling."
+      "About is a personal portfolio and archive of interests, tastes, and references.",
+      "Its responsive layout presents profile content from a single data file.",
+      "The site uses vanilla HTML, CSS, and JavaScript with no framework or build step.",
     ],
     languages: ["JavaScript", "CSS", "HTML"]
   },
@@ -27,9 +27,9 @@ export const micrMs26Batch = {
   },
   "m-d/micr.dev": {
     paragraphs: [
-      "micr.dev is the small 3D portfolio site built with Spline that the landing URL serves with its optical effects and spline-powered camera work.",
-      "The site is the portfolio's front door, so the 3D scene, assets, and landing copy live together and can be tuned as one experience.",
-      "The repo ships the Spline scene, chrome-safe copy, and the acceleration-friendly build so the site runs smooth whenever hardware acceleration is available."
+      "Room is an interactive 3D portfolio built with a standalone Three.js renderer.",
+      "It preserves the original room, interactions, media, and auxiliary routes without relying on the Spline runtime.",
+      "The repository contains the optimized scene, assets, and site build; the original Spline version remains on its legacy branch.",
     ],
     languages: ["JavaScript", "HTML"]
   },
@@ -51,9 +51,9 @@ export const micrMs26Batch = {
   },
   "m-d/quarzite": {
     paragraphs: [
-      "Quarzite stores the gallery assets and contextual copy that micr.dev surfaces in its specialized showcase.",
-      "Quarzite has its own visual language and context, so the gallery, exports, and supporting narrative live in a dedicated repo instead of being flattened into the main site.",
-      "The repo reuses the same Spline exports, static assets, and scripting hooks so the Quarzite scene renders with the intended camera, lighting, and typography."
+      "Quarzite is a dedicated site for a character and commissioned artwork.",
+      "It combines a gallery with an interactive 3D model and adapts its layout for mobile devices.",
+      "The site uses JavaScript, HTML, and CSS, with Three.js for its 3D viewer and JSON files for gallery content.",
     ],
     languages: ["JavaScript", "HTML", "CSS", "TypeScript"]
   },

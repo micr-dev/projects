@@ -11,9 +11,9 @@ export const softwareBatchA = {
   },
   akron: {
     paragraphs: [
-      "Akron is a practice and utility mod menu for Celeste, running inside Everest with an in-game overlay for routing, HUD visibility, capture, setup sharing, and attempt status.",
-      "Player tools are normally scattered across separate menus and external utilities, so Akron consolidates startpos tools, retry helpers, frame and timescale controls, and room-lab utilities into one overlay accessible with Tab.",
-      "It's built in C# as a .NET Everest mod, integrates with external mods like Speedrun Tool, CelesteTAS, and Extended Variant Mode, and supports shareable .akr setup packs for personal and community configurations."
+      "Akron is a practice and utility mod menu for Celeste, built for Everest.",
+      "Its in-game overlay brings together start positions, retry helpers, frame controls, HUD tools, and shareable setups.",
+      "Development has ended indefinitely; the source code and existing releases remain available.",
     ],
     languages: ["C#", "JavaScript", "Shell", "PowerShell"]
   },
@@ -129,11 +129,11 @@ export const softwareBatchA = {
     ],
     languages: ["TypeScript", "Dockerfile"],
   },
-  codexport: {
+  canonfig: {
     paragraphs: [
-      "codexport replicates a canonical Codex setup from a master machine to followers over a Tailscale-reachable HTTP service, keeping one source of truth without committing secrets to GitHub.",
-      "Operators who maintain tuned configurations on one machine need the same defaults elsewhere, but copying plaintext auth files or keeping multiple repos in sync manually does not scale.",
-      "The master serves a content-hashed bundle including config, hooks, MCP definitions, and skills; followers pin the fingerprint, pull updates at session start, and let the managed launcher repair MCP paths automatically.",
+      "Canonfig keeps AI agent configuration consistent across Linux, macOS, and Windows.",
+      "Author shared instructions, skills, hooks, MCP servers, settings, and tool recipes once, then project them into supported agent harnesses.",
+      "The TypeScript CLI also syncs source-machine configuration to followers and keeps machine-local items separate.",
     ],
     languages: ["JavaScript", "TypeScript"],
   },
@@ -163,9 +163,9 @@ export const softwareBatchA = {
   },
   "elevenlabs-webui": {
     paragraphs: [
-      "elevenlabs-webui-client is a lean Python package that reuses the ElevenLabs WebUI auth flow to expose refresh-token based TTS operations outside the browser.",
-      "The package is built for setups that rely on WebUI-style credentials instead of the public API, with support for Firebase refresh tokens, optional browser profile extraction, and CLI helpers.",
-      "The CLI wraps the auth dance, streams MP3 output with timestamp alignment, and rotates credentials while keeping the optional xi-api-key fallback dormant."
+      "elevenlabs-webui-client is an unmaintained Python client for ElevenLabs WebUI authentication.",
+      "It was built to use browser-style refresh tokens for text-to-speech operations outside the web app.",
+      "The repository currently marks the client as not working.",
     ],
     languages: ["Python"]
   },

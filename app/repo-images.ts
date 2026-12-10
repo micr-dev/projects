@@ -8,6 +8,11 @@ const placeholderImages = [
 ];
 
 const repoImages: Record<string, string> = {
+  "enquadre": "enquadre.webp",
+  "openvector": "openvector.webp",
+  "cllm": "cllm.webp",
+  "ableton-cli": "ableton-cli.webp",
+  "skills": "skills.webp",
   "m-d/about": "about.webp",
   "m-d/ai": "ai.webp",
   "aesthetics-judge": "aesthetics-judge.webp",
@@ -34,7 +39,7 @@ const repoImages: Record<string, string> = {
   "chatgpt-webui-mcp": "chatgpt-webui-mcp.webp",
   cinco: "cinco.webp",
   "codex-live-voice": "codex-live-voice.webp",
-  codexport: "codexport.webp",
+  canonfig: "canonfig.webp",
   "crabbox-template-boxes": "crabbox-template-boxes.webp",
   "claude-skills": "claude-skills.webp",
   "grill-with-facts": "grill-with-facts.webp",

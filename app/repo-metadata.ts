@@ -8,6 +8,36 @@ export interface RepoMetadata {
 }
 
 export const repoMetadata: Record<string, RepoMetadata> = {
+  "enquadre": {
+    repo: "Microck/enquadre",
+    sourceUrl: "https://github.com/Microck/enquadre",
+    livePreviewUrl: "https://enquadre.micr.dev",
+    isPrivate: false,
+  },
+  "openvector": {
+    repo: "Microck/openvector",
+    sourceUrl: "https://github.com/Microck/openvector",
+    livePreviewUrl: "https://openvector.app",
+    isPrivate: false,
+  },
+  "cllm": {
+    repo: "Microck/cllm",
+    sourceUrl: "https://github.com/Microck/cllm",
+    livePreviewUrl: null,
+    isPrivate: false,
+  },
+  "ableton-cli": {
+    repo: "Microck/ableton-cli",
+    sourceUrl: "https://github.com/Microck/ableton-cli",
+    livePreviewUrl: null,
+    isPrivate: false,
+  },
+  "skills": {
+    repo: "Microck/skills",
+    sourceUrl: "https://github.com/Microck/skills",
+    livePreviewUrl: null,
+    isPrivate: false,
+  },
   "m-d/about": {
     archived: true,
     repo: "micr-dev/about",
@@ -31,8 +61,7 @@ export const repoMetadata: Record<string, RepoMetadata> = {
   akron: {
     repo: "Microck/Akron",
     sourceUrl: "https://github.com/Microck/Akron",
-    livePreviewUrl: "https://akron.micr.dev/docs",
-    livePreviewLabel: "Read docs",
+    livePreviewUrl: null,
     isPrivate: false,
   },
   "akron-discord": {
@@ -44,7 +73,7 @@ export const repoMetadata: Record<string, RepoMetadata> = {
   "akron-website": {
     repo: "Microck/akron-website",
     sourceUrl: "https://github.com/Microck/akron-website",
-    livePreviewUrl: "https://akron.micr.dev",
+    livePreviewUrl: null,
     isPrivate: false,
   },
   altman: {
@@ -156,12 +185,11 @@ export const repoMetadata: Record<string, RepoMetadata> = {
     livePreviewUrl: null,
     isPrivate: false,
   },
-  codexport: {
+  canonfig: {
     archived: true,
-    repo: "Microck/codexport",
-    sourceUrl: "https://github.com/Microck/codexport",
-    livePreviewUrl: "https://www.npmjs.com/package/codexport",
-    livePreviewLabel: "View package",
+    repo: "Microck/canonfig",
+    sourceUrl: "https://github.com/Microck/canonfig",
+    livePreviewUrl: "https://canonfig.micr.dev",
     isPrivate: false,
   },
   "crabbox-template-boxes": {
@@ -364,8 +392,8 @@ export const repoMetadata: Record<string, RepoMetadata> = {
   },
   "m-d/micr.dev": {
     archived: true,
-    repo: "micr-dev/micr.dev",
-    sourceUrl: "https://github.com/micr-dev/micr.dev",
+    repo: "micr-dev/room",
+    sourceUrl: "https://github.com/micr-dev/room",
     livePreviewUrl: null,
     isPrivate: false,
   },
@@ -498,7 +526,7 @@ export const repoMetadata: Record<string, RepoMetadata> = {
     repo: "Microck/rosario",
     sourceUrl: "https://github.com/Microck/rosario",
     livePreviewUrl: "https://rosario.fyi",
-    isPrivate: true,
+    isPrivate: false,
   },
   revisor: {
     archived: true,
@@ -534,7 +562,7 @@ export const repoMetadata: Record<string, RepoMetadata> = {
     repo: "Microck/solecist",
     sourceUrl: "https://github.com/Microck/solecist",
     livePreviewUrl: null,
-    isPrivate: true,
+    isPrivate: false,
   },
   sincronizado: {
     archived: true,

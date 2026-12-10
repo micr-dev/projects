@@ -99,9 +99,9 @@ export const softwareBatchB = {
   },
   micromail: {
     paragraphs: [
-      "Micromail is a self-hosted temporary email service built with Next.js that turns a single Gmail inbox into unlimited disposable addresses by reading catch-all domain mail through the Gmail API.",
-      "Existing temp-mail providers require giving a third party access to your domains or force you into their infrastructure, so micromail keeps everything on your own domain with a Google Workspace catch-all you already control.",
-      "The frontend polls every 5 seconds for real-time inbox updates, supports multi-domain setups via environment variables, authenticates API access with configurable keys, and ships an interactive Scalar docs page at `/docs` alongside an OpenAPI 3.1 spec.",
+      "Micromail is a self-hosted temporary email service for domains you control.",
+      "Choose a Gmail API backend or Cloudflare Email Routing and Workers to receive messages.",
+      "The Next.js app provides disposable inboxes, API access, and documentation without relying on a public temp-mail provider.",
     ],
     languages: ["TypeScript", "CSS", "JavaScript"],
   },
@@ -171,17 +171,17 @@ export const softwareBatchB = {
   },
   protoncode: {
     paragraphs: [
-      "Protoncode is a tray-first desktop app for Windows and Linux that watches a live Proton Mail session and surfaces masked OTP notifications near the system tray.",
-      "Opening Proton Mail every time leaks codes and interrupts workflows, so Protoncode keeps a hidden window with masked overlays that only reveal codes when the user asks.",
-      "The Rust binary hosts embedded webviews, hooks autostart keys, and lets you reveal or copy codes without opening the inbox.",
+      "Protoncode is a proof-of-concept desktop tray app for masked Proton Mail OTP notifications on Windows and Linux.",
+      "It watches a mail session and provides controls to reveal or copy codes near the system tray.",
+      "The repository currently marks the proof of concept as not working.",
     ],
     languages: ["Rust"],
   },
   raft: {
     paragraphs: [
-      "Raft is a self-hosted CLI for persistent Linux workspaces on operator-owned Incus hosts.",
-      "It combines remote host onboarding with commands to create workspaces, run commands in them, connect over SSH, and stop them, plus file transfer, Docker, snapshots, and forks.",
-      "The Python CLI provisions and verifies Linux hosts over SSH, then manages Incus containers with capacity checks and persistent disks; its docs cover desktop access and backup recovery.",
+      "Raft creates and manages private Linux workspaces on infrastructure you control.",
+      "Its CLI handles commands, file transfer, snapshots, forks, Docker, and private desktops on Incus hosts.",
+      "Trusted provider plugins extend locations beyond the core Incus backend, and a built-in MCP server exposes workspace operations to agents.",
     ],
     languages: ["Python", "TypeScript", "JavaScript", "Shell", "CSS"],
   },

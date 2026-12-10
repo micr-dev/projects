@@ -16,10 +16,8 @@ test("project previews never duplicate their source repository", () => {
 
 test("package, mod, docs, and download actions describe their destination", () => {
   const expectedLabels = {
-    "akron": "Read docs",
     "moji": "Read docs",
     "anydesk-legacy-bin": "View package",
-    "codexport": "View package",
     "revisor": "View package",
     "camofox-mcp": "View package",
     "discord-self-mcp": "View package",
@@ -32,6 +30,12 @@ test("package, mod, docs, and download actions describe their destination", () =
 });
 
 test("actual live sites keep their preview actions", () => {
-  assert.equal(repoMetadata["akron-website"].livePreviewUrl, "https://akron.micr.dev");
+  assert.equal(repoMetadata.canonfig.livePreviewUrl, "https://canonfig.micr.dev");
+  assert.equal(repoMetadata.canonfig.sourceUrl, "https://github.com/Microck/canonfig");
   assert.equal(repoMetadata.nagrom.livePreviewUrl, "https://microck.github.io/nagrom/");
+});
+
+test("unavailable Akron previews do not link to the offline site", () => {
+  assert.equal(repoMetadata.akron.livePreviewUrl, null);
+  assert.equal(repoMetadata["akron-website"].livePreviewUrl, null);
 });

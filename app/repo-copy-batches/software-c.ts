@@ -1,6 +1,14 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const softwareBatchC = {
+  reacted: {
+    paragraphs: [
+      "Reacted is a bilingual site exploring how people on X responded to the use of AI in games.",
+      "It groups collected posts by stance and argument, with filters and visual summaries for each study.",
+      "The site explains its collection and labelling methods, privacy choices, and limits alongside the data.",
+    ],
+    languages: ["JavaScript", "CSS", "HTML"],
+  },
   "enquadre": {
     paragraphs: [
       "enquadre is an offline-first screenshot tool for Windows, macOS, and Linux.",

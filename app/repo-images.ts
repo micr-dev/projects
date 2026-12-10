@@ -8,6 +8,7 @@ const placeholderImages = [
 ];
 
 const repoImages: Record<string, string> = {
+  reacted: "reacted.webp",
   "enquadre": "enquadre.webp",
   "openvector": "openvector.webp",
   "cllm": "cllm.webp",

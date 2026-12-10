@@ -1,10 +1,10 @@
 import test from "node:test";
 import assert from "node:assert/strict";
-import { repoMetadata } from "./repo-metadata.ts";
+import { getRepoSourceAction, repoMetadata } from "./repo-metadata.ts";
 
 test("project previews never duplicate their source repository", () => {
   for (const [project, metadata] of Object.entries(repoMetadata)) {
-    if (metadata.livePreviewUrl) {
+    if (metadata.livePreviewUrl && metadata.sourceUrl) {
       assert.notEqual(
         metadata.livePreviewUrl.replace(/\/$/, "").toLowerCase(),
         metadata.sourceUrl.replace(/\/$/, "").toLowerCase(),
@@ -38,4 +38,13 @@ test("actual live sites keep their preview actions", () => {
 test("unavailable Akron previews do not link to the offline site", () => {
   assert.equal(repoMetadata.akron.livePreviewUrl, null);
   assert.equal(repoMetadata["akron-website"].livePreviewUrl, null);
+});
+
+test("source actions distinguish public, private, and unavailable source", () => {
+  assert.equal(getRepoSourceAction(repoMetadata.canonfig), "source");
+  assert.equal(getRepoSourceAction({ ...repoMetadata.canonfig, isPrivate: true }), "private");
+  assert.equal(getRepoSourceAction(repoMetadata.reacted), null);
+  assert.equal(repoMetadata.reacted.sourceUrl, null);
+  assert.equal(repoMetadata.reacted.isPrivate, null);
+  assert.equal(repoMetadata.reacted.livePreviewUrl, "https://reacted.micr.dev/");
 });

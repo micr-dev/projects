@@ -1,13 +1,24 @@
 export interface RepoMetadata {
   archived?: boolean;
-  isPrivate: boolean;
+  isPrivate: boolean | null;
   livePreviewUrl: string | null;
   livePreviewLabel?: string;
   repo: string;
-  sourceUrl: string;
+  sourceUrl: string | null;
+}
+
+export function getRepoSourceAction(metadata: RepoMetadata): "private" | "source" | null {
+  if (metadata.isPrivate === true) return "private";
+  return metadata.sourceUrl ? "source" : null;
 }
 
 export const repoMetadata: Record<string, RepoMetadata> = {
+  reacted: {
+    repo: "reacted",
+    sourceUrl: null,
+    livePreviewUrl: "https://reacted.micr.dev/",
+    isPrivate: null,
+  },
   "enquadre": {
     repo: "Microck/enquadre",
     sourceUrl: "https://github.com/Microck/enquadre",

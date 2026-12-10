@@ -15,7 +15,7 @@ import {
   getRepoLqip,
 } from "../../app/repo-images";
 import type { RepoDescription } from "../../app/repo-description-types";
-import type { RepoMetadata } from "../../app/repo-metadata";
+import { getRepoSourceAction, type RepoMetadata } from "../../app/repo-metadata";
 import type { RepoSection } from "../../app/repo-sections";
 import { getAdjacentProjectIndex, partitionCatalogue } from "../../app/repo-catalogue";
 import { createHoverFrameScheduler } from "./hover-frame-scheduler";
@@ -1616,16 +1616,16 @@ const Skiper80 = ({ sections, initialSlug }: Skiper80Props) => {
                         {activeItem.metadata.livePreviewLabel ?? "Live Preview"} <CircleArrowOutUpRight className="size-3.5" />
                       </a>
                     ) : null}
-                    {activeItem.metadata.isPrivate ? (
+                    {getRepoSourceAction(activeItem.metadata) === "private" ? (
                       <span
                         onClick={(event) => event.stopPropagation()}
                         className="bg-background flex h-9 items-center gap-2 rounded-xl px-3 text-sm font-medium opacity-80"
                       >
                         Closed Source <Lock className="size-3.5" />
                       </span>
-                    ) : (
+                    ) : getRepoSourceAction(activeItem.metadata) === "source" ? (
                       <a
-                        href={activeItem.metadata.sourceUrl}
+                        href={activeItem.metadata.sourceUrl ?? undefined}
                         target="_blank"
                         rel="noreferrer"
                         onClick={(event) => event.stopPropagation()}
@@ -1633,7 +1633,7 @@ const Skiper80 = ({ sections, initialSlug }: Skiper80Props) => {
                       >
                         See Source Code <BookOpen className="size-3.5" />
                       </a>
-                    )}
+                    ) : null}
                   </div>
                 </motion.div>
               </motion.div>

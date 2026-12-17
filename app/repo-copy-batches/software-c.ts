@@ -1,6 +1,14 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const softwareBatchC = {
+  quotanerf: {
+    paragraphs: [
+      "quotanerf tracks how much work one percent of an AI coding plan quota buys over time.",
+      "Its public charts compare Codex, Claude Code, and Antigravity usage using reports from an opt-in CLI.",
+      "The collector shares usage statistics without uploading prompts, code, file names, or credentials.",
+    ],
+    languages: ["TypeScript", "Go", "JavaScript", "CSS", "Python", "HTML"],
+  },
   reacted: {
     paragraphs: [
       "Reacted is a bilingual site exploring how people on X responded to the use of AI in games.",

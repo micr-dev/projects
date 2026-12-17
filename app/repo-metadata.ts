@@ -13,6 +13,12 @@ export function getRepoSourceAction(metadata: RepoMetadata): "private" | "source
 }
 
 export const repoMetadata: Record<string, RepoMetadata> = {
+  quotanerf: {
+    repo: "Microck/quotanerf",
+    sourceUrl: "https://github.com/Microck/quotanerf",
+    livePreviewUrl: "https://quotanerf.micr.dev/",
+    isPrivate: false,
+  },
   reacted: {
     repo: "reacted",
     sourceUrl: null,

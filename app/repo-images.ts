@@ -8,6 +8,7 @@ const placeholderImages = [
 ];
 
 const repoImages: Record<string, string> = {
+  quotanerf: "quotanerf.webp",
   reacted: "reacted.webp",
   "enquadre": "enquadre.webp",
   "openvector": "openvector.webp",

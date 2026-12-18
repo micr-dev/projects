@@ -1,10 +1,5 @@
 # Repo List
 ## Software
-quotanerf
-reacted
-enquadre
-openvector
-cllm
 ableton-cli
 aesthetics-judge
 akron
@@ -19,18 +14,20 @@ bdss-website
 bettersaves
 boilify
 calendar-peek-extension
-Celeste-SkinMod
+canonfig
 cat-monitor
+Celeste-SkinMod
 chalcopyrite
 cinco
+cllm
 cloudssh
 codex-live-voice
-canonfig
 crabbox-template-boxes
 dialogue-textbox
 DXFtoIRL
 elevenlabs-cli
 elevenlabs-webui
+enquadre
 galleton
 gitbanana
 github-open-counts-script
@@ -42,13 +39,13 @@ handy-codex
 hermes-dayshift
 hermes-nightshift
 kagi-cli
-omp-kagi-cli
-omp-multi-codex
 kefine-website
 keyflare-qmk-tool
 keygen-bench
 logos
 lsops
+md2pkt
+mic-hotkey-remapper
 m-d/about
 m-d/ai
 m-d/blog
@@ -57,8 +54,6 @@ m-d/microkeebs
 m-d/quarzite
 m-d/thinko
 m-d/tokens
-md2pkt
-mic-hotkey-remapper
 micromail
 moji
 ms26/bansho
@@ -71,15 +66,18 @@ mullgate
 nagrom
 old-f3
 ollama-quota-bench
+omp-kagi-cli
+omp-multi-codex
 onairo
 opencode-studio
+openvector
 pangram-cli
 protoncode
+quotanerf
 raft
 ravenbin-cli
+reacted
 reddit-cli
-vinted-cli
-xianyu-cli
 remind-me-later
 rental-search
 revisor
@@ -90,10 +88,10 @@ simple-pool
 sincronizado
 solecist
 SpainGPT
-suno-api-cli
 squircle
-syntaxis
+suno-api-cli
 supabase-keepalive
+syntaxis
 t3-chat-zipper
 tabmap
 tailstick
@@ -107,10 +105,12 @@ upstash-keepalive
 vapora
 veskforge
 veyoff
+vinted-cli
 vss
-wallapop-cli
 waa-desktop-24
+wallapop-cli
 waterWAV
+xianyu-cli
 
 ## Hardware
 ancla
@@ -130,12 +130,12 @@ namecheap-mcp
 perplexity-mcp
 
 ## Skills
-skills
 claude-skills
 grill-with-facts
 gsap-skills
 minecraft-server-skill
 seedance-skills
+skills
 tailor-coderabbit-config
 ui-unslop
 

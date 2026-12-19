@@ -3,49 +3,49 @@ import type { RepoDescription } from "../repo-description-types";
 export const softwareBatchC = {
   quotanerf: {
     paragraphs: [
-      "quotanerf tracks how much work one percent of an AI coding plan quota buys over time.",
-      "Its public charts compare Codex, Claude Code, and Antigravity usage using reports from an opt-in CLI.",
-      "The collector shares usage statistics without uploading prompts, code, file names, or credentials.",
+      "quotanerf tracks how much work one percent of an AI coding plan's quota provides over time, using reports from Codex, Claude Code and Antigravity.",
+      "Its public charts make it possible to compare readings over time and see whether the same amount of token usage is consuming more of a plan's quota. Anyone can explore the data without installing the collector.",
+      "An opt-in CLI collects quota readings and usage counts, then signs each report locally. Prompts, code, file names, credentials and private keys stay on the user's machine.",
     ],
     languages: ["TypeScript", "Go", "JavaScript", "CSS", "Python", "HTML"],
   },
   reacted: {
     paragraphs: [
-      "Reacted is a bilingual site exploring how people on X responded to the use of AI in games.",
-      "It groups collected posts by stance and argument, with filters and visual summaries for each study.",
-      "The site explains its collection and labelling methods, privacy choices, and limits alongside the data.",
+      "Reacted is a bilingual site that studies how people on X responded to the use of AI in games, through separate collections of public posts.",
+      "Each study groups posts by stance and argument, with filters and visual summaries that let readers explore the responses instead of relying on a single headline number.",
+      "The site describes how posts were collected and labelled, alongside privacy decisions and the limits of the data. The underlying datasets and their annotations are also available for inspection.",
     ],
     languages: ["JavaScript", "CSS", "HTML"],
   },
   "enquadre": {
     paragraphs: [
-      "enquadre is an offline-first screenshot tool for Windows, macOS, and Linux.",
-      "Capture regions or windows, annotate images, redact details, and copy text with OCR.",
-      "A native tray and separate Rust-based editor keep the capture workflow small and responsive.",
+      "enquadre is an offline-first screenshot tool for Windows, macOS and Linux, built around a small capture workflow rather than a cloud account or a larger recording suite.",
+      "Select a window, pane or region, adjust the bounds, then copy, save or annotate the capture. The editor includes arrows, text, redaction and numbered steps, while offline OCR can copy text from the image.",
+      "A native tray runs separately from the Rust-based GPUI editor, so the editor can close and release the screenshot when it is no longer needed. Quick copy and quick save can finish a capture as soon as the mouse is released.",
     ],
     languages: ["Rust", "C", "TypeScript", "JavaScript", "CSS", "HTML", "Swift", "Python", "Shell", "PowerShell", "NSIS", "MDX"],
   },
   "openvector": {
     paragraphs: [
-      "openvector converts raster images into editable vectors on your device.",
-      "Use its browser editor, desktop app, CLI, or Node.js library to trace images and export vector formats.",
-      "A shared Rust engine powers automatic tracing, palette controls, segmentation editing, and background removal.",
+      "openvector turns raster images such as PNG and JPEG into editable vectors, with tracing that runs on the user's device rather than uploading images to a server.",
+      "The editor offers automatic tracing, manual palettes, segmentation editing and background removal. It can export SVG, PDF, EPS, AI, DXF and EMF, as well as raster images, and supports batch conversion.",
+      "One Rust engine powers the desktop app, browser editor, CLI and Node.js library. The browser version compiles the GPUI editor to WebAssembly, while the other interfaces make the same engine available to desktop users and scripts.",
     ],
     languages: ["Rust", "C", "TypeScript", "JavaScript", "CSS", "HTML", "Python", "Shell", "PowerShell", "NSIS"],
   },
   "cllm": {
     paragraphs: [
-      "cllm runs open-weight models on Colab or Kaggle GPUs through a local API endpoint.",
-      "It provides OpenAI- and Anthropic-compatible interfaces for coding tools, with a panel for models and runtime settings.",
-      "This fork of kllm adds a Colab runtime and GPU selection; the upstream project supplies the relay, Kaggle integration, and panel.",
+      "cllm serves open-weight models on Colab or Kaggle GPUs through a local gateway with OpenAI- and Anthropic-compatible APIs for coding tools and other clients.",
+      "The gateway gives clients one address as GPU jobs start, stop or rotate. Its CLI can select models, inspect status, prewarm a runtime and release GPUs when they are no longer needed.",
+      "Originally a fork of kllm, the project adds a Colab provider alongside Kaggle. A TypeScript worker runs in a small Python notebook entry point, with optional model-engine adapters.",
     ],
     languages: ["Python", "JavaScript", "HTML", "CSS", "Jinja", "Shell", "PowerShell", "Batchfile"],
   },
   "ableton-cli": {
     paragraphs: [
-      "ableton-cli controls an open Ableton Live Set from a terminal.",
-      "It can inspect sessions, create tracks and clips, edit notes, and control playback through a Live Remote Script.",
-      "The Python CLI is a fork of Ableton MCP and communicates directly with the script without requiring an MCP server.",
+      "ableton-cli controls an open Ableton Live Set from a terminal, connecting directly to a Live Remote Script without requiring an MCP server, AI client or account.",
+      "It can inspect sessions, create tracks and clips, edit MIDI notes and control playback. Commands return JSON for scripts, and optional tools can analyse audio or preview MIDI edits offline.",
+      "The Python CLI is a fork of Ableton MCP. It talks to the Remote Script over a local TCP connection; the script's port has no authentication and is intended to stay on loopback.",
     ],
     languages: ["Python"],
   },
@@ -67,49 +67,49 @@ export const softwareBatchC = {
   },
   "xianyu-cli": {
     paragraphs: [
-      "xianyu-cli is an unofficial terminal client for Xianyu (Goofish).",
-      "Search listings, inspect items and sellers, and read your account, listings, and favorites.",
-      "The Go CLI embeds its session engine and outputs JSON by default for scripts and agents.",
+      "xianyu-cli is an unofficial terminal client for Xianyu, also known as Goofish, for browsing the second-hand marketplace from scripts or a shell.",
+      "Search the catalogue with filters, inspect a listing's price, details and seller, and read your own profile, listings and favourites. JSON output makes the results usable by other tools.",
+      "The Go CLI embeds its session engine in release builds and is distributed for Windows, macOS and Linux. It brings the marketplace workflow to the terminal without requiring the phone app for each lookup.",
     ],
     languages: ["Go", "Makefile"],
   },
   "vinted-cli": {
     paragraphs: [
-      "vinted-cli is an unofficial terminal client for Vinted.",
-      "Search the catalogue, watch searches and listings, and message sellers from your account.",
-      "The Go CLI imports browser cookies and outputs JSON by default for scripts and agents.",
+      "vinted-cli is an unofficial terminal client for searching Vinted, watching marketplace activity and messaging sellers from your own account.",
+      "Searches use catalogue filters, while watches can track searches, items and members for changes. The command-line output can be used by scripts instead of checking each result manually in a browser.",
+      "The Go CLI imports browser cookies rather than asking for a password and is distributed as a single binary. It also offers a browser-assisted login flow using Chrome or Chromium.",
     ],
     languages: ["Go"],
   },
   "reddit-cli": {
     paragraphs: [
-      "reddit-cli is a read-only terminal tool for researching Reddit.",
-      "Search communities, read comment threads and explore users through the Reddit API or the Arctic Shift archive.",
-      "The Rust CLI stores fetched data in SQLite for offline search and provides JSON output for scripts and agents.",
+      "reddit-cli is a read-only terminal tool for researching Reddit without posting, voting or changing an account.",
+      "Search across communities, inspect users and read comment threads, including replies hidden behind 'load more'. The Arctic Shift archive provides another source for date, author and comment-text searches.",
+      "The Rust CLI saves fetched data in a local SQLite store for offline search and returns structured JSON for scripts and agents. Live Reddit access uses app credentials; archive queries need none.",
     ],
     languages: ["Rust", "JavaScript", "Nix", "Shell", "Makefile"],
   },
   cloudssh: {
     paragraphs: [
-      "cloudssh provides disposable Codex Cloud virtual machines as SSH workspaces.",
-      "Use it as a Sandbox SDK provider or a Raft location to create, connect to and destroy workspaces.",
-      "The TypeScript provider uses the workssh helper and supports reconnecting and an optional resume-only keepalive.",
+      "cloudssh makes disposable Codex Cloud virtual machines available as SSH workspaces through a Sandbox SDK provider or a Raft location.",
+      "It lets a tool create a workspace, connect to it, run work and destroy it when finished, rather than treating an existing environment as disposable. It also supports reconnecting to a workspace.",
+      "The TypeScript provider drives the workssh helper and uses a resume-only keepalive when configured. It does not purchase credits or modify existing environments.",
     ],
     languages: ["TypeScript", "Python", "JavaScript"],
   },
   tabmap: {
     paragraphs: [
-      "Tabmap is a Chromium extension that groups related tabs using Codex or an OpenAI-compatible model.",
-      "Review, rename and edit groups before applying them, then classify new tabs without reprocessing the ones already checked.",
-      "It uses a Manifest V3 side panel and supports an optional Codex connector or an OpenAI-compatible API.",
+      "Tabmap is a Chromium extension that uses Codex or an OpenAI-compatible model to suggest groups for related tabs in the current browser window.",
+      "Review the proposed groups, rename or merge them and move tabs before applying the result. Pinned tabs and tabs already in groups stay in place, and new tabs can be classified without reprocessing earlier ones.",
+      "The Manifest V3 extension presents the workflow in a side panel. It can use an optional local Codex connector or connect directly to an OpenAI-compatible API.",
     ],
     languages: ["TypeScript", "CSS", "HTML"],
   },
   logos: {
     paragraphs: [
-      "Logo Archive is a browsable collection of about 7,300 historical trademarks and symbols from two 1973 reference works.",
-      "Explore the marks on an infinite fisheye canvas or search the index by firm, business, designer, country and year.",
-      "The static site combines a Canvas and WebGL view with digitized catalogue credits and an agent skill for logo design.",
+      "Logo Archive is a browsable collection of about 7,300 historical trademarks and symbols digitised from two sets of reference books published in 1973.",
+      "The site lets visitors explore marks on an infinite fisheye canvas or search catalogue credits by firm, business, designer, country and year. The credits come from digitised sources and may contain errors.",
+      "A static Canvas and WebGL interface displays the archive, and a companion agent skill searches it for design references. The collection is a non-commercial design-history reference, not an endorsement from the marks' owners.",
     ],
     languages: ["Python", "HTML", "JavaScript"],
   },

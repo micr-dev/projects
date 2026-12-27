@@ -1,6 +1,70 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const softwareBatchC = {
+  "clept": {
+    paragraphs: [
+      "clept is a local clipboard history app for Windows, macOS and Linux, designed to open near where you are typing.",
+      "Search and pin copied text, formatted content, images and files, or select multiple items to paste them in order. Retention limits and an in-memory-only mode let users control what is kept.",
+      "The history is encrypted on disk with a key stored in the operating system credential store. The app skips copies marked private by password managers and makes no network connections.",
+    ],
+    languages: ["Rust", "TypeScript", "JavaScript", "CSS", "Python", "Shell", "PowerShell", "NSIS", "MDX"],
+  },
+  "ekorre": {
+    paragraphs: [
+      "ekorre routes a computer through proxies the user already owns, rather than selling a proxy service.",
+      "A local TUN tunnel sends application traffic through an HTTP, HTTPS, SOCKS4a or SOCKS5 proxy. A fail-closed firewall blocks direct traffic if the connection drops, within the platform limits documented by the project.",
+      "The desktop app and CLI can import proxies, check exits and select countries. A browser extension can also use a different country from the rest of the machine.",
+    ],
+    languages: ["Rust", "TypeScript", "JavaScript", "CSS", "HTML", "Shell", "PowerShell", "NSIS", "MDX"],
+  },
+  "iphone-look": {
+    paragraphs: [
+      "iPhone Look develops Blender renders into images that resemble photos from an iPhone, as a Blender add-on, command-line tool and Python library.",
+      "Its processing adjusts exposure, tone, sharpening and noise using settings fitted to real iPhone 15 Pro Max photos. It starts from the original render, so settings can be changed without repeatedly processing the same output.",
+      "The project implements its own approximation rather than Apple’s closed image pipeline. Its documentation describes the measurements, known differences and recommended render settings.",
+    ],
+    languages: ["Python", "Swift"],
+  },
+  "turing-eyes": {
+    paragraphs: [
+      "Turing Eyes is a browser extension that estimates whether posts and selected text show signs of AI writing.",
+      "Users choose which supported sites to scan and can inspect Human, Assisted and AI scores for each result. The project warns that scores describe text rather than its author and should not be used as sole evidence against someone.",
+      "A downloaded model runs locally in the browser with WebGPU, keeping scanned text and results on the device. It is available for Chrome and Firefox.",
+    ],
+    languages: ["TypeScript", "JavaScript", "Python", "CSS", "HTML"],
+  },
+  "tierlist": {
+    paragraphs: [
+      "AI Tierlist is a browser-based tool for ranking AI models and coding harnesses, with the option to make a custom tier list.",
+      "Drag items between tiers, adjust the list and add custom logos to make a ranking that fits the comparison. The finished list can be exported as a PNG for sharing.",
+      "The site is built as a static page, so the ranking interface runs in the browser without requiring a separate application.",
+    ],
+    languages: ["HTML", "Python"],
+  },
+  "minecut-resolve": {
+    paragraphs: [
+      "minecut for DaVinci Resolve finds block breaks and placements in Minecraft footage and turns selected moments into a new editing timeline.",
+      "A local vision model analyzes the area around the crosshair. Users can review detections, filter block types and adjust clip timing before creating a timeline with the original media and linked audio.",
+      "The project works with Resolve Free and Studio, and can export an OTIO timeline when direct integration is unavailable. Analysis runs offline and leaves the original timeline unchanged.",
+    ],
+    languages: ["Python", "Rust", "JavaScript", "CSS", "HTML", "Lua", "Swift", "C#", "Shell", "Batchfile"],
+  },
+  "sheepit-cli": {
+    paragraphs: [
+      "sheepit-cli is an unofficial terminal client for the SheepIt Blender render farm, bringing both earning and project management into one tool.",
+      "It runs the official render client in the background to earn points, and can submit Blender projects, follow their progress and download finished frames. An overnight mode can close selected apps before rendering and reopen them afterwards.",
+      "The CLI supports macOS, Windows and Linux. It uses galleton to renew the website session for project operations, while the official client handles rendering for other users.",
+    ],
+    languages: ["TypeScript", "JavaScript", "CSS", "MDX"],
+  },
+  "geekhack-cli": {
+    paragraphs: [
+      "geekhack-cli is an unofficial, read-only terminal client for the Geekhack mechanical keyboard forum.",
+      "Search posts by terms, author, board or date, list boards and read complete multi-page threads. Output retains links, quotes and attachments, with JSON available for scripts and agents.",
+      "The Python CLI uses the forum’s own search. When Geekhack presents its guest challenge, a person must answer it; the tool does not solve it automatically.",
+    ],
+    languages: ["Python"],
+  },
   quotanerf: {
     paragraphs: [
       "quotanerf tracks how much work one percent of an AI coding plan's quota provides over time, using reports from Codex, Claude Code and Antigravity.",

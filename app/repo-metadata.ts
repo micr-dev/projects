@@ -13,6 +13,54 @@ export function getRepoSourceAction(metadata: RepoMetadata): "private" | "source
 }
 
 export const repoMetadata: Record<string, RepoMetadata> = {
+  "clept": {
+    repo: "Microck/clept",
+    sourceUrl: "https://github.com/Microck/clept",
+    livePreviewUrl: "https://clept.micr.dev/",
+    isPrivate: false,
+  },
+  "ekorre": {
+    repo: "Microck/ekorre",
+    sourceUrl: "https://github.com/Microck/ekorre",
+    livePreviewUrl: "https://ekorre.micr.dev/",
+    isPrivate: false,
+  },
+  "iphone-look": {
+    repo: "Microck/iphone-look",
+    sourceUrl: "https://github.com/Microck/iphone-look",
+    livePreviewUrl: null,
+    isPrivate: false,
+  },
+  "turing-eyes": {
+    repo: "Microck/turing-eyes",
+    sourceUrl: "https://github.com/Microck/turing-eyes",
+    livePreviewUrl: "https://turing.micr.dev/",
+    isPrivate: false,
+  },
+  "tierlist": {
+    repo: "Microck/tierlist",
+    sourceUrl: "https://github.com/Microck/tierlist",
+    livePreviewUrl: "https://ai-tierlist.micr.dev/",
+    isPrivate: false,
+  },
+  "minecut-resolve": {
+    repo: "Microck/minecut-resolve",
+    sourceUrl: "https://github.com/Microck/minecut-resolve",
+    livePreviewUrl: null,
+    isPrivate: false,
+  },
+  "sheepit-cli": {
+    repo: "Microck/sheepit-cli",
+    sourceUrl: "https://github.com/Microck/sheepit-cli",
+    livePreviewUrl: "https://sheepit.micr.dev/",
+    isPrivate: false,
+  },
+  "geekhack-cli": {
+    repo: "Microck/geekhack-cli",
+    sourceUrl: "https://github.com/Microck/geekhack-cli",
+    livePreviewUrl: null,
+    isPrivate: false,
+  },
   quotanerf: {
     repo: "Microck/quotanerf",
     sourceUrl: "https://github.com/Microck/quotanerf",

@@ -8,6 +8,14 @@ const placeholderImages = [
 ];
 
 const repoImages: Record<string, string> = {
+  "clept": "clept.webp",
+  "ekorre": "ekorre.webp",
+  "iphone-look": "iphone-look.webp",
+  "turing-eyes": "turing-eyes.webp",
+  "tierlist": "tierlist.webp",
+  "minecut-resolve": "minecut-resolve.webp",
+  "sheepit-cli": "sheepit-cli.webp",
+  "geekhack-cli": "geekhack-cli.webp",
   quotanerf: "quotanerf.webp",
   reacted: "reacted.webp",
   "enquadre": "enquadre.webp",

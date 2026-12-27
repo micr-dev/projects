@@ -37,12 +37,6 @@ export const repoMetadata: Record<string, RepoMetadata> = {
     livePreviewUrl: "https://turing.micr.dev/",
     isPrivate: false,
   },
-  "tierlist": {
-    repo: "Microck/tierlist",
-    sourceUrl: "https://github.com/Microck/tierlist",
-    livePreviewUrl: "https://ai-tierlist.micr.dev/",
-    isPrivate: false,
-  },
   "minecut-resolve": {
     repo: "Microck/minecut-resolve",
     sourceUrl: "https://github.com/Microck/minecut-resolve",

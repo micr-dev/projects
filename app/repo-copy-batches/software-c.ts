@@ -33,14 +33,6 @@ export const softwareBatchC = {
     ],
     languages: ["TypeScript", "JavaScript", "Python", "CSS", "HTML"],
   },
-  "tierlist": {
-    paragraphs: [
-      "AI Tierlist is a browser-based tool for ranking AI models and coding harnesses, with the option to make a custom tier list.",
-      "Drag items between tiers, adjust the list and add custom logos to make a ranking that fits the comparison. The finished list can be exported as a PNG for sharing.",
-      "The site is built as a static page, so the ranking interface runs in the browser without requiring a separate application.",
-    ],
-    languages: ["HTML", "Python"],
-  },
   "minecut-resolve": {
     paragraphs: [
       "minecut for DaVinci Resolve finds block breaks and placements in Minecraft footage and turns selected moments into a new editing timeline.",

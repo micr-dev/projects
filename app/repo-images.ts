@@ -12,7 +12,6 @@ const repoImages: Record<string, string> = {
   "ekorre": "ekorre.webp",
   "iphone-look": "iphone-look.webp",
   "turing-eyes": "turing-eyes.webp",
-  "tierlist": "tierlist.webp",
   "minecut-resolve": "minecut-resolve.webp",
   "sheepit-cli": "sheepit-cli.webp",
   "geekhack-cli": "geekhack-cli.webp",

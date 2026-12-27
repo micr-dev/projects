@@ -1,6 +1,14 @@
 import type { RepoDescription } from "../repo-description-types";
 
 export const softwareBatchC = {
+  "colab-share": {
+    paragraphs: [
+      "colab-share gives a trusted guest an SSH shell with the Colab CLI already signed in, so they can run scripts on Google Colab and collect their results.",
+      "A small Linux container provides the guest shell, while a separate broker on the host handles credential refreshes. The host can set an expiry, pause token requests and manage SSH keys for each share.",
+      "Guests receive usable Google access tokens and can spend compute units or reach services on the host network. The project recommends a dedicated account and explains these access limits in its documentation.",
+    ],
+    languages: ["Go", "Python", "Shell", "Makefile", "Dockerfile"],
+  },
   "clept": {
     paragraphs: [
       "clept is a local clipboard history app for Windows, macOS and Linux, designed to open near where you are typing.",

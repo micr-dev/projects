@@ -23,6 +23,7 @@ clept
 cllm
 cloudssh
 codex-live-voice
+colab-share
 crabbox-template-boxes
 dialogue-textbox
 DXFtoIRL

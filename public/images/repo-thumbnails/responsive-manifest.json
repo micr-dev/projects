@@ -178,6 +178,11 @@
     300,
     2000
   ],
+  "colab-share": [
+    300,
+    1000,
+    2000
+  ],
   "crabbox-template-boxes": [
     300,
     2000

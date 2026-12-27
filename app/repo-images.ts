@@ -8,6 +8,7 @@ const placeholderImages = [
 ];
 
 const repoImages: Record<string, string> = {
+  "colab-share": "colab-share.webp",
   "clept": "clept.webp",
   "ekorre": "ekorre.webp",
   "iphone-look": "iphone-look.webp",

@@ -13,6 +13,12 @@ export function getRepoSourceAction(metadata: RepoMetadata): "private" | "source
 }
 
 export const repoMetadata: Record<string, RepoMetadata> = {
+  "colab-share": {
+    repo: "Microck/colab-share",
+    sourceUrl: "https://github.com/Microck/colab-share",
+    livePreviewUrl: null,
+    isPrivate: false,
+  },
   "clept": {
     repo: "Microck/clept",
     sourceUrl: "https://github.com/Microck/clept",
